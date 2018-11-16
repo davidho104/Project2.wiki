@@ -1,4 +1,4 @@
--- user table
+`-- user table
 CREATE TABLE users (
 user_id
 first_name
@@ -66,4 +66,4 @@ date_taken
 
 
 
- 
+ `
